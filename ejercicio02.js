@@ -8,7 +8,7 @@ const personajesSimpsons = [
   { nombre: "Ralph", edad: 8, rol: "Compañero de clase" },
   { nombre: "Milhouse", edad: 10, rol: "Amigo" },
   { nombre: "Nelson", edad: 12, rol: "Bravucón" },
-  { nombre: "Martin", edad: 10, rol: "Compañero de clase" }
+  { nombre: "Marti", edad: 10, rol: "Compañero de clase" }
 ];
 
 const personajeEncontrado = personajesSimpsons.find((personaje) => personaje.nombre === "Bart");
